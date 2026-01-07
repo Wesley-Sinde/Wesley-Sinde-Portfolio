@@ -16,33 +16,88 @@ $experiences = [
         ]
     ],
     [
-        'title' => 'Full-Stack Software Developer',
-        'company' => 'Freelance',
-        'location' => 'Remote',
-        'period' => '2019 - 2024',
-        'type' => 'Freelance',
-        'description' => 'Provided comprehensive software development services to clients worldwide, specializing in web and mobile application development.',
+        'title' => 'Senior IT Support',
+        'company' => 'Optica',
+        'location' => 'Nairobi, Kenya',
+        'period' => 'August 2023 - June 2024',
+        'type' => 'Full-time',
+        'description' => 'Provided comprehensive technical support and managed IT infrastructure for a leading organization.',
         'achievements' => [
-            'Developed custom web applications using React, Vue.js, Laravel, and Django',
-            'Built mobile applications for iOS and Android using React Native and Flutter',
-            'Implemented RESTful APIs and microservices architectures',
-            'Collaborated with international teams using agile methodologies',
-            'Maintained 98% client satisfaction rate with consistent 5-star reviews'
+            'Provided timely technical support to end-users, addressing hardware and software issues with professionalism',
+            'Collaborated with cross-functional teams to deploy and maintain IT systems including workstations, servers, and networking equipment',
+            'Managed user accounts and permissions, ensuring data security and implementing cybersecurity measures',
+            'Conducted system diagnostics using advanced tools to identify root causes and minimize downtime',
+            'Participated in technology upgrades, software installations, and hardware replacements',
+            'Assisted in disaster recovery and business continuity planning',
+            'Created comprehensive documentation and knowledge base articles for efficient issue resolution',
+            'Provided end-user training and workshops to promote technology literacy',
+            'Monitored system performance and proactively suggested improvements'
         ]
     ],
     [
-        'title' => 'Software Developer',
-        'company' => 'Various Tech Companies',
-        'location' => 'Kenya',
-        'period' => '2018 - 2019',
-        'type' => 'Contract',
-        'description' => 'Worked on diverse projects ranging from enterprise systems to consumer-facing applications.',
+        'title' => 'Head of ICT',
+        'company' => 'Topmax Training College',
+        'location' => 'Nairobi, Kenya',
+        'period' => 'August 2022 - August 2023',
+        'type' => 'Full-time',
+        'description' => 'Led the ICT department and oversaw all technology initiatives for the college.',
         'achievements' => [
-            'Contributed to the development of large-scale business management systems',
-            'Participated in code reviews and mentored junior developers',
-            'Implemented best practices for code quality and testing',
-            'Worked with cross-functional teams including designers and product managers',
-            'Optimized application performance resulting in 40% faster load times'
+            'Developed and implemented comprehensive ICT strategies aligned with college goals',
+            'Managed a team of IT professionals, providing guidance and mentorship',
+            'Managed IT infrastructure including network systems, servers, and software applications',
+            'Evaluated and implemented emerging technologies to enhance efficiency and security',
+            'Developed and enforced IT policies and procedures for compliance with industry standards',
+            'Improved digital literacy and technology integration across departments',
+            'Developed a Student Portal using Laravel, JavaScript, and CSS with user authentication and interactive features',
+            'Collaborated with faculty to incorporate digital tools into instructional practices'
+        ]
+    ],
+    [
+        'title' => 'Graphic Designer',
+        'company' => 'deepAfrica',
+        'location' => 'Thika, Kenya',
+        'period' => 'July 2021 - October 2022',
+        'type' => 'Full-time',
+        'description' => 'Created diverse digital assets and maintained visual identity for the organization.',
+        'achievements' => [
+            'Created logos, banners, social media graphics, infographics, and promotional materials',
+            'Maintained cohesive and consistent visual identity across all platforms',
+            'Utilized industry-standard design software to transform concepts into appealing designs',
+            'Collaborated with marketing, content creation, and web development teams',
+            'Actively sought stakeholder feedback and iterated designs to exceed expectations',
+            'Delivered innovative and impactful visual solutions that resonated with target audience'
+        ]
+    ],
+    [
+        'title' => 'Technical Support Representative',
+        'company' => 'Mediheal Group of Hospitals',
+        'location' => 'Eldoret, Kenya',
+        'period' => 'April 2020 - January 2021',
+        'type' => 'Full-time',
+        'description' => 'Provided technical support to hospital staff ensuring smooth IT operations in healthcare environment.',
+        'achievements' => [
+            'Provided comprehensive technical support to doctors, nurses, and administrative personnel',
+            'Communicated effectively with end-users to diagnose and resolve technical issues',
+            'Documented and tracked support requests within defined SLAs',
+            'Maintained accurate records of issues and solutions',
+            'Contributed to implementation of IT policies, procedures, and security protocols',
+            'Assisted in deployment of new software and hardware systems'
+        ]
+    ],
+    [
+        'title' => 'Full-Stack Software Developer',
+        'company' => 'Freelance',
+        'location' => 'Remote',
+        'period' => '2017 - Present',
+        'type' => 'Freelance',
+        'description' => 'Provided comprehensive software development services to clients worldwide, specializing in web and mobile application development.',
+        'achievements' => [
+            'Developed WorkWave - comprehensive inventory, accounting, and HRM software (2017-2022)',
+            'Created JobMart - sophisticated job portal connecting job seekers with employers',
+            'Built custom web applications using React, Vue.js, Laravel, and Django',
+            'Developed mobile applications for iOS and Android using React Native and Flutter',
+            'Implemented RESTful APIs and microservices architectures',
+            'Maintained 98% client satisfaction rate with consistent positive reviews'
         ]
     ]
 ];
@@ -53,7 +108,7 @@ $experiences = [
         <div class="text-center mb-16">
             <h2 class="text-4xl md:text-5xl font-bold mb-4">Work <span class="gradient-text">Experience</span></h2>
             <p class="text-xl text-gray-400 max-w-3xl mx-auto">
-                My professional journey and career milestones
+                My professional journey spanning IT support, development, and leadership roles
             </p>
         </div>
         

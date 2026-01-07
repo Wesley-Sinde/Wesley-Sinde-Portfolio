@@ -127,7 +127,7 @@
                         <i class="fas fa-graduation-cap text-3xl text-purple-400"></i>
                     </div>
                     <h4 class="font-semibold mb-2">2018</h4>
-                    <p class="text-gray-400 text-sm">Graduated with BSc in Computer Science</p>
+                    <p class="text-gray-400 text-sm">Started my career in BSc in Computer Science</p>
                 </div>
                 <div class="text-center">
                     <div class="bg-gray-800 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
